@@ -3,7 +3,7 @@ import mongoose from 'mongoose';
 import { createApp } from './app.js';
 
 const PORT = process.env.PORT || 5000;
-const MONGO_URI = process.env.MONGO_URI;
+const MONGO_URI = process.env.MONGO_URI || process.env.MONGODB_URI;
 
 if (!MONGO_URI) {
   console.error('Missing MONGO_URI in server/.env');
