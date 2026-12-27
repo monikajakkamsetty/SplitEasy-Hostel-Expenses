@@ -35,5 +35,5 @@ const expenseSchema = new mongoose.Schema(
 
 expenseSchema.index({ date: -1, createdAt: -1 });
 
-const Expense = mongoose.model('Expense', expenseSchema);
+const Expense = mongoose.models.Expense || mongoose.model('Expense', expenseSchema);
 export default Expense;

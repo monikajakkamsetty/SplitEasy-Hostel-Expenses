@@ -26,5 +26,5 @@ personSchema.pre('validate', function normalizeName(next) {
   next();
 });
 
-const Person = mongoose.model('Person', personSchema);
+const Person = mongoose.models.Person || mongoose.model('Person', personSchema);
 export default Person;
